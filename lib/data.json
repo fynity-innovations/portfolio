@@ -1,0 +1,169 @@
+{
+  "hero": {
+    "availability": "AVAILABLE FOR OPPORTUNITIES",
+    "name": "SaiVineeth Nagireddy",
+    "role": "Data Analyst & Business Intelligence Specialist",
+    "description": "Transforming complex data into actionable insights. Specializing in predictive analytics, dashboard development, and data-driven strategy for enterprise clients.",
+    "buttons": {
+      "primary": "Get in touch",
+      "secondary": "View projects"
+    },
+    "stats": [
+      { "value": "5+", "label": "YEARS EXPERIENCE" },
+      { "value": "50+", "label": "PROJECTS DELIVERED" },
+      { "value": "12+", "label": "TEAMS COLLABORATED" },
+      { "value": "6", "label": "CERTIFICATIONS" }
+    ]
+  },
+
+  "experience": [
+    {
+      "role": "Senior Data Analyst",
+      "company": "Infosys Limited",
+      "location": "Bangalore, India",
+      "period": "2021 - Present",
+      "description": "Leading BI initiatives and advanced analytics projects for Fortune 500 clients. Architecting data pipelines and creating executive dashboards.",
+      "highlights": [
+        "40% EFFICIENCY IMPROVEMENT",
+        "15+ DASHBOARDS",
+        "$2M COST SAVINGS"
+      ]
+    },
+    {
+      "role": "Data Analyst",
+      "company": "Cognizant Technology Solutions",
+      "location": "Chennai, India",
+      "period": "2019 - 2021",
+      "description": "Developed ETL pipelines and interactive dashboards. Collaborated with cross-functional teams to drive data-driven decision making.",
+      "highlights": [
+        "30% FASTER REPORTING",
+        "8 AUTOMATION WORKFLOWS",
+        "99.8% DATA ACCURACY"
+      ]
+    }
+  ],
+
+  "skills": [
+    {
+      "title": "LANGUAGES",
+      "items": ["Python", "SQL", "R", "DAX", "M Query"]
+    },
+    {
+      "title": "BI TOOLS",
+      "items": ["Power BI", "Tableau", "Looker", "QlikView"]
+    },
+    {
+      "title": "DATABASES",
+      "items": ["PostgreSQL", "MySQL", "MongoDB", "Snowflake"]
+    },
+    {
+      "title": "MODELING",
+      "items": [
+        "Predictive Analytics",
+        "Statistical Analysis",
+        "Machine Learning",
+        "A/B Testing"
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "Sales Performance Dashboard",
+      "description": "Real-time executive dashboard tracking revenue, conversions, and regional performance with predictive forecasting models.",
+      "tags": ["Power BI", "SQL Server", "Python"],
+      "link": "https://github.com/your-repo-1"
+    },
+    {
+      "title": "Customer Churn Prediction",
+      "description": "Machine learning model predicting customer churn with 87% accuracy, enabling proactive retention strategies.",
+      "tags": ["Python", "Scikit-Learn", "Tableau"],
+      "link": "https://github.com/your-repo-2"
+    },
+    {
+      "title": "Supply Chain Analytics Platform",
+      "description": "End-to-end analytics solution optimizing inventory management and reducing logistics costs by 22%.",
+      "tags": ["Snowflake", "DBT", "Looker"],
+      "link": "https://github.com/your-repo-3"
+    },
+    {
+      "title": "Marketing Attribution Model",
+      "description": "Multi-touch attribution system measuring campaign effectiveness across 12+ channels with ROI tracking.",
+      "tags": ["Python", "BigQuery", "Data Studio"],
+      "link": "https://github.com/your-repo-4"
+    }
+  ],
+
+  "certifications": [
+    {
+      "title": "Google Data Analytics Professional",
+      "issuer": "Google"
+    },
+    {
+      "title": "IBM Data Science Professional",
+      "issuer": "IBM"
+    },
+    {
+      "title": "Microsoft Certified: Power BI Data Analyst",
+      "issuer": "Microsoft"
+    },
+    {
+      "title": "Tableau Desktop Specialist",
+      "issuer": "Tableau"
+    },
+    {
+      "title": "AWS Certified Data Analytics",
+      "issuer": "Amazon"
+    },
+    {
+      "title": "Advanced SQL for Data Science",
+      "issuer": "Coursera"
+    }
+  ],
+
+  "contact": {
+    "heading": "Let's work together",
+    "description": "I’m currently available for full-time opportunities and consulting projects. Let’s discuss how data can drive your business forward.",
+    "availability": "AVAILABLE FOR WORK — OPEN TO RELOCATION",
+    "footerName": "SaiVineeth Nagireddy",
+    "footerText": "Data Analyst & BI Specialist · 2026",
+    "items": [
+      {
+        "type": "EMAIL",
+        "value": "nagireddysaivineeth@email.com",
+        "link": "mailto:nagireddysaivineeth@email.com"
+      },
+      {
+        "type": "PHONE",
+        "value": "+91 90141 65513",
+        "link": "tel:+919014165513"
+      },
+      {
+        "type": "LINKEDIN",
+        "value": "/saivineeth-nagireddy",
+        "link": "https://www.linkedin.com/in/saivineeth-nagireddy"
+      },
+      {
+        "type": "GITHUB",
+        "value": "/SaiVineethNagireddy",
+        "link": "https://github.com/SaiVineethNagireddy"
+      }
+    ]
+  },
+
+  "getInTouch": {
+    "heading": "Get In Touch",
+    "subheading": "Have a project, idea, or opportunity? Let’s talk.",
+    "form": {
+      "nameLabel": "FULL NAME",
+      "namePlaceholder": "John Doe",
+      "emailLabel": "EMAIL ADDRESS",
+      "emailPlaceholder": "john.doe@email.com",
+      "subjectLabel": "SUBJECT",
+      "subjectPlaceholder": "Project Discussion",
+      "messageLabel": "MESSAGE",
+      "messagePlaceholder": "Write your message here...",
+      "buttonText": "Send Message"
+    }
+  }
+}
